@@ -72,15 +72,27 @@ npx modern-web-guidance@latest search "animate a dialog modal backdrop"
 
 Te devuelve una lista de guías relacionadas con esa búsqueda. La búsqueda va en inglés.
 
-## Si tu proyecto ya existe
+## Si tu proyecto ya existe: el modo de modernización (auditoría)
 
-La herramienta trae un escaneo que busca patrones viejos en un proyecto:
+Para webs que ya existen, la documentación de Chrome describe un **flujo de modernización** (en el README aparece como el escaneo `legacy-scan`). Busca patrones viejos en tu proyecto y le ayuda al agente a cambiarlos por funciones nuevas del navegador. Pide la **versión 1.0 o más nueva**: instala o actualiza con `npx modern-web-guidance@latest install` o `npx modern-web-guidance@latest update`.
+
+Dos formas de usarlo:
+
+1. **Pídeselo al agente en tus palabras.** La documentación da este ejemplo de pedido (en inglés): «Modernize this repository using Modern Web Guidance. Scan our frontend files for legacy patterns, verify the findings, and propose a modernization plan before making any code edits.» Es decir: que escanee, verifique y **te proponga un plan antes de tocar código**. También puedes apuntarlo a una carpeta concreta.
+2. **Correr el escaneo tú mismo** en la carpeta del proyecto:
 
 ```
 npx modern-web-guidance@latest legacy-scan .
 ```
 
-Ten en cuenta su límite: revisa una lista limitada de patrones. No audita todo tu código ni lo arregla solo.
+Lo que dice la documentación sobre cómo funciona: el escaneo corre en tu computadora y **no hace llamadas a un modelo de IA ni gasta tokens**. Los hallazgos los revisa después tu agente, que descarta los falsos positivos mirando el código de alrededor.
+
+Ten en cuenta sus límites:
+
+- **Es una lista corta de patrones, no una auditoría completa.** Revisa solo los patrones que se pueden detectar sin falsos positivos: según la documentación, cerca del 20 % de unas 200 guías. No revisa todo tu código ni garantiza que tu web quede «moderna».
+- **No es obligatorio que cambie algo.** Código viejo que funciona puede dejarse como está; decide con quien te hace la web.
+- Si nombras un solo componente en tu pedido, el agente hace una consulta normal de guía, no el escaneo del proyecto.
+- La documentación dice que la integración con CI/CD (revisión automática al subir cambios) todavía está en desarrollo.
 
 ## Privacidad
 
@@ -102,6 +114,17 @@ El código del proyecto se publica con licencia Apache 2.0 y se instala con un c
 - Cómo empezar (documentación de Chrome): https://developer.chrome.com/docs/modern-web-guidance/get-started
 - La medición del equipo de Chrome: https://developer.chrome.com/blog/top-10-things-ai-gets-wrong-in-web-dev
 - Tablero con los resultados de la prueba: https://googlechrome.github.io/modern-web-guidance-src/
+- Flujo de modernización (documentación de Chrome): https://developer.chrome.com/docs/modern-web-guidance/modernization-workflow
+
+## Fuentes
+
+Consultadas el 28-nov-2026 (America/Caracas):
+
+- README oficial (instalación, «Requires Node.js 22 or later», `legacy-scan`, telemetría, tabla de resultados del 20-nov): https://raw.githubusercontent.com/GoogleChrome/modern-web-guidance/main/README.md
+- Licencia Apache 2.0 (API de GitHub): https://api.github.com/repos/GoogleChrome/modern-web-guidance
+- Instalación y actualizaciones automáticas: https://developer.chrome.com/docs/modern-web-guidance/get-started
+- Flujo de modernización, escaneo local sin llamadas a un modelo y alcance del ~20 %: https://developer.chrome.com/docs/modern-web-guidance/modernization-workflow
+- Cifra «cerca de 50 % → cerca de 90 %»: https://developer.chrome.com/blog/top-10-things-ai-gets-wrong-in-web-dev
 
 ---
 

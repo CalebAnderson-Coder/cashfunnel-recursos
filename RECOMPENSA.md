@@ -1,4 +1,4 @@
-# CAZA: Claude BugHunter
+# RECOMPENSA: Claude BugHunter
 
 Recurso del video de Claude BugHunter — Brian Anderson / CashFunnel, 2 de diciembre de 2026.
 
@@ -27,4 +27,4 @@ Si quieres aprender a hacer reels con IA paso a paso, la comunidad «Contenido e
 https://github.com/elementalsouls/Claude-BugHunter
 
 ---
-Palabra clave: **CAZA** · Brian Anderson
+Palabra clave: **RECOMPENSA** · Brian Anderson

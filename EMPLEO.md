@@ -85,4 +85,8 @@ No encontramos una versión sin código de AIHawk. La alternativa manual funcion
 
 Guía de Brian Anderson / CashFunnel, noviembre de 2026. Resumen propio en español; los datos, comandos y enlaces salen del repositorio oficial al 30 de noviembre de 2026. Este material no es de los autores originales ni está patrocinado por ellos.
 
-Si quieres aprender a hacer reels con IA paso a paso, la comunidad «Contenido en Sistema» en Skool es gratis: https://www.skool.com/primer-empleado-ia-6500
+## Siguiente paso: la comunidad gratis
+
+Si quieres seguir aprendiendo a usar la IA paso a paso, únete gratis a «Contenido en Sistema» en Skool: https://www.skool.com/primer-empleado-ia-6500
+
+Pide entrar y Brian aprueba cada solicitud a mano.

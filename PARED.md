@@ -1,6 +1,6 @@
 # PARED: RuView
 
-Recurso del video de RuView — Brian Anderson / CashFunnel, 6 de diciembre de 2026.
+Recurso del video de RuView — Brian Anderson / CashFunnel, 1 de diciembre de 2026.
 
 ## Qué hace
 

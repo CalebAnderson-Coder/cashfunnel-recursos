@@ -53,3 +53,5 @@ Consultadas el 14-nov-2026, America/Caracas (HTTP 200):
 - Planes: https://claude.com/pricing
 
 Guía educativa de Brian Anderson. No es un producto de Anthropic ni una promesa de un ahorro fijo en la factura. El recurso es esta guía; no un embudo de terceros.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

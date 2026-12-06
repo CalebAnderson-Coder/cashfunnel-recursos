@@ -56,3 +56,5 @@ reverse-api-engineer
 - Sites with aggressive bot detection may block capture or require manual interaction. The tool does not get around that, and you shouldn't try.
 - The client is a first draft. Test it, and expect it to need fixes when the site changes.
 - The project changes fast (last update 15 Nov 2026 when checked). Re-read the README before you install.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

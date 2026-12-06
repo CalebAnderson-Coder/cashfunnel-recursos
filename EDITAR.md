@@ -49,3 +49,5 @@ Entrégame un draft revisado. Cada nota que te dé, escríbela en el skill.
 
 ---
 ¿Quieres que te lo armemos con tus clips? Escríbeme por DM **@briananderson.ai**.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

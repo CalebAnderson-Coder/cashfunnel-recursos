@@ -208,3 +208,5 @@ Consultadas en el paquete del 18-nov-2026, America/Caracas:
 
 ---
 ¿Quieres que lo dejemos instalado en tu Claude Code y armemos juntos el primer proyecto? Escríbeme por DM **@briananderson.ai**.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

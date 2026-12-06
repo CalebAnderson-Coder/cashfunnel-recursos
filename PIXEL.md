@@ -41,3 +41,5 @@ la cara y con mi voz siempre por encima de la música. Enséñame una hoja de fo
 ```
 
 Comentaste **PÍXEL** y por eso te llegó esta guía. Si haces el tuyo, mándamelo: me encanta ver versiones.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

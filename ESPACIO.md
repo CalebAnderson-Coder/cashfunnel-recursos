@@ -71,3 +71,5 @@ Consejos que aprendimos haciéndolo:
 - Fuentes: Inter, JetBrains Mono y Cormorant Garamond — SIL Open Font License (Google Fonts).
 - Música del video: «Blip Stream» — Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/
 - Los tres comandos y las páginas de esta carpeta: libres para que los uses y modifiques.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

@@ -87,3 +87,5 @@ Lee el `SKILL.md` y los scripts que trae. Revisa qué comandos ejecuta y a qué 
 
 Guía educativa de Brian Anderson. No es un producto oficial de Taste Skill, Emil Kowalski ni Impeccable.
 ¿Quieres que lo apliquemos a la web de tu negocio? Escríbeme por DM en TikTok o Instagram: @briananderson.ai
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

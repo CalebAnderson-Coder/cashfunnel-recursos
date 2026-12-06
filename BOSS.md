@@ -56,3 +56,5 @@ If an agent will touch your people or your money, do these three things before y
 - Do not treat $62,000 as the current loss. It is the Times’s figure from 4 Aug 2026.
 - The model behind Luna changed over the experiment. The video does not name a model, and this page does not depend on one.
 - Names and photos of the employees are not used here.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

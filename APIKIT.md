@@ -60,3 +60,5 @@ Antes de usarlo en un negocio: lee la fila del proveedor, los términos de uso (
 - Licencia: MIT
 
 Guía educativa de Brian Anderson. No es un producto de open-free-llm-api ni una promesa de que una capa gratis vaya a mantenerse igual.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

@@ -40,3 +40,5 @@ Sé concreto. Marca supuestos. No inventes resultados ni pruebas sociales.
 
 ---
 ¿Quieres que te lo armemos con tu oferta? Escríbeme por DM **@briananderson.ai**.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

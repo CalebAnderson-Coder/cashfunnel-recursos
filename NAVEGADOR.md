@@ -32,3 +32,5 @@ Quiero usar Agent Browser de Vercel Labs para una tarea de navegador.
 ## Límites
 
 El agente puede equivocarse; revisa sus acciones y confirma cualquier envío, compra o publicación. El uso de tu agente o modelo puede tener costos propios. La instalación, observación y una tarea completa aún no se han probado de punta a punta en Windows y macOS para esta guía.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

@@ -24,3 +24,5 @@ Responde las preguntas del "Chair", mira el debate y descarga el PDF. El reporte
 
 ## Ojo
 Un consejo completo usa bastante de tu plan (muchas corridas de subagentes). Úsalo para decisiones que importan.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

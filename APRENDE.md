@@ -79,3 +79,5 @@ La búsqueda web opcional (Tavily, Brave, Exa, Firecrawl u Ollama alojado) y el 
 - LearnHarness — [amosblomqvist](https://github.com/amosblomqvist) y contribuidores, licencia AGPL-3.0.
 - Sitio oficial: https://learnharness.ai
 - Música del video: «Digital Lemonade» — Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

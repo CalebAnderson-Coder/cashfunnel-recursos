@@ -19,3 +19,5 @@ Ojo: los flujos de impuestos están pensados para EE. UU.
 
 ## Empieza por una tarea concreta
 Ej.: *"Tengo 5 facturas vencidas, prepárame recordatorios con buen tono"*. No intentes automatizar todo el primer día.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

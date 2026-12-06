@@ -65,3 +65,5 @@ The paper notes that admin and finance tasks look easier for people, yet the age
 - The pop-up failure was reported for the OpenHands agent using text-based browsing; not every agent fails the same way.
 - "Carnegie Mellon–led" is shorthand. The paper lists the affiliations as CMU, Independent, and Duke.
 - "Assistant, not department" is my framing, not the paper's.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

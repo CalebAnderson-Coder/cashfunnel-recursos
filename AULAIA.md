@@ -41,3 +41,5 @@ Cuando apruebas el cuestionario, el curso ofrece una **insignia de finalización
 4. Sigue con Cowork y, si te interesa el marco, AI Fluency.
 
 Fuente: páginas oficiales de Claude Academy (revisadas el 10-nov-2026, America/Caracas).
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

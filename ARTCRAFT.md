@@ -34,3 +34,5 @@ En Estados Unidos, el plan **Creative Cloud Pro** sale a **69,99 USD al mes** en
 - Licencias: revisa cada repo (el equipo publica licencias permisivas, p. ej. MIT o Apache-2.0 según el proyecto). Lee el NOTICE y las condiciones actuales antes de usarlo en un encargo de cliente.
 
 Fuente: sitio oficial, press kit y README de PhotoCraft (revisados el 10-nov-2026, America/Caracas).
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

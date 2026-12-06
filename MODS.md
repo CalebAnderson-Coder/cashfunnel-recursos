@@ -50,3 +50,5 @@ Abre un chat nuevo. Los mods cargan cuando empieza un chat, y `/reload-plugins` 
 - Claude Code: según tu plan.
 
 Fuente: README, `marketplace.json` y `plugin.json` del repo oficial (commit `33a936f`, revisado el 9-nov-2026).
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

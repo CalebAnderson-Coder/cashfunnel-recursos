@@ -32,3 +32,5 @@ Antes de darle un acceso: *"Si un atacante controlara este agente mañana, ¿cu�
 
 ---
 Recurso del video del caso Binance. ¿Quieres revisar los accesos de tus agentes? Escríbeme por DM **@briananderson.ai**.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

@@ -28,3 +28,5 @@ https://github.com/career-ops-hq/career-ops
 
 ---
 Palabra clave: **EMPLEO** · Brian Anderson
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

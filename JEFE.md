@@ -27,3 +27,5 @@ https://github.com/garrytan/gstack
 
 ---
 Palabra clave: **JEFE** · Brian Anderson
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

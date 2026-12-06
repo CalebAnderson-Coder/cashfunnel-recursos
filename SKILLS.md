@@ -25,3 +25,5 @@ Pídele: *"Usa content-strategy y dame 4 pilares de contenido y un calendario de
 
 ---
 ¿Quieres que lo configuremos para tu negocio? Escríbeme por DM **@briananderson.ai**.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

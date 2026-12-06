@@ -88,3 +88,5 @@ Consultadas el 23-nov-2026, America/Caracas:
 - Sitio del proyecto: https://www.openmausbot.com
 
 OpenMausBot es un proyecto independiente de Milind Soni y sus colaboradores, inspirado en Grok Bot. No está afiliado a xAI, Meta, OpenAI ni Manus. Guía educativa de Brian Anderson / CashFunnel.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

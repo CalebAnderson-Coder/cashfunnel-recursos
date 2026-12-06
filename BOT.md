@@ -27,3 +27,5 @@ El bot responde y agenda; **los pagos y descuentos los aprueba una persona**.
 
 ---
 ¿Quieres un agente de WhatsApp hecho a medida? Escríbeme por DM **@briananderson.ai**.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

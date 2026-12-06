@@ -63,3 +63,5 @@ Primera prueba sencilla:
 
 - README del repo (secciones «Requirements», «Install», «Usage» y «FAQ»), consultado el 24-nov-2026.
 - Datos del repo en la API de GitHub (licencia Apache 2.0, estrellas), consultados el 24-nov-2026.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

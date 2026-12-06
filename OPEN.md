@@ -14,3 +14,5 @@ Código abierto **no** significa que el modelo sea gratis: pagas el agente/clave
 2. Conecta tu agente o clave.
 3. Elige plantilla (landing, deck, dashboard) + sistema de diseño, escribe el brief y revisa la vista previa.
 4. Pasa el HTML a tu agente de código para seguir construyendo, o exporta.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

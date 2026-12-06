@@ -14,3 +14,5 @@
 ## Cómo combinarlas
 Pide a Claude Code la web con UI UX Pro Max activo → agrega componentes de 21st.dev → anima con Motion → revisa en el navegador (móvil y escritorio) antes de entregar.
 No hay precio ni ahorro de tiempo garantizado: revisa siempre el resultado. Para más herramientas de diseño, mira el recurso **DISEÑO**.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

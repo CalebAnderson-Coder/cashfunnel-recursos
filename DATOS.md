@@ -71,3 +71,5 @@ Consultadas el 16-nov-2026, America/Caracas:
 
 ---
 ¿Quieres que revisemos juntos un primer cliente, en un sitio donde sí tengas permiso? Escríbeme por DM **@briananderson.ai**.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

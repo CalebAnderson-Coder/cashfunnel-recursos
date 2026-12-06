@@ -15,3 +15,5 @@ En el reel de Instagram muestro cómo junto una auditoría técnica con **Ranksc
 - https://rankscale.ai · Auditoría de página: https://rankscale.ai/features/page-audit
 - Mide si ChatGPT, Perplexity, Gemini, Claude y AI Overviews mencionan y citan tu marca. Su auditoría revisa rastreo de bots de IA, schema y E-E-A-T. Es de pago (desde ~US$20/mes; ver https://rankscale.ai/pricing).
 - Flujo: auditoría de Claude SEO + auditoría de Rankscale → pídele a Claude *"Une ambos reportes en una lista priorizada de correcciones para el desarrollador"*.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

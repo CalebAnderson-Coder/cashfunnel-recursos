@@ -60,3 +60,5 @@ Arrastra un archivo, un `.zip` o una carpeta (por ejemplo el `dist` de un front-
 ## Nota
 
 El paquete npm también apunta a https://ficp.io; no afirmamos una relación más allá de lo que esté en el registro.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

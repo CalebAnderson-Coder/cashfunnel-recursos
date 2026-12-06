@@ -49,3 +49,5 @@ No copies frases ni cifras de los videos. Mis frases: ...
 - Usa formatos de otros como inspiración de estructura, nunca su cara, su voz, sus clips ni su marca.
 
 ¿Quieres que te ayude a armar el tuyo? Escríbeme «MOTOR» por mensaje directo.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

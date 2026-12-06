@@ -131,3 +131,5 @@ Consultadas el 28-nov-2026 (America/Caracas):
 Guía de Brian Anderson / CashFunnel, noviembre de 2026. Resumen propio en español; los nombres, comandos y enlaces salen de las páginas oficiales. Este material no es de los autores originales ni está patrocinado por ellos.
 
 Si quieres aprender a hacer reels con IA paso a paso, la comunidad «Contenido en Sistema» en Skool es gratis: https://www.skool.com/primer-empleado-ia-6500
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

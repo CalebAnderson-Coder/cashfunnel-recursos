@@ -12,3 +12,5 @@ Que salga limpio es el mínimo, **no una garantía**.
 
 ## Más reglas
 Lee también **PERMISOS: accesos que nunca le doy a un agente de IA** (link en el índice de recursos).
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

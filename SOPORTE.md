@@ -87,3 +87,5 @@ El agente responde, clasifica y recuerda. **Pagos, descuentos y excepciones los 
 ---
 Guía educativa de Brian Anderson / CashFunnel. Fuentes revisadas el 9-nov-2026 (hora Caracas). No es un producto oficial de Uber, Airbnb, Meta ni Make.
 ¿Quieres que lo armemos para tu negocio? Escríbeme por DM en TikTok o Instagram: @briananderson.ai
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

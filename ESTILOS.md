@@ -78,3 +78,5 @@ Consultadas el 14-nov-2026, America/Caracas:
 - Adobe After Effects, planes: https://www.adobe.com/products/aftereffects/plans.html
 
 Guía educativa de Brian Anderson. No es un producto de Lemomo, Anthropic ni Adobe, ni una promesa de resultados.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

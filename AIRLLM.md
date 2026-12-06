@@ -31,3 +31,5 @@ Dependencias: ___ · descarga: ___ · primer split: ___ · prompt: ___
 
 Fuente primaria: https://github.com/lyogavin/airllm/blob/main/README.md
 Licencia de biblioteca: Apache 2.0 (LICENSE oficial conservado); conserva avisos y licencia al redistribuir código. Marcas/logos no quedan automáticamente licenciados por esto. La licencia de cada modelo es independiente.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

@@ -51,3 +51,5 @@ El propio repo describe un stack de referencia en planes gratis (Vercel Hobby + 
 - App de Meta: la API no cobra por estos envíos; un proveedor de conexión opcional (si lo usas) sí tiene su propio precio.
 
 Fuente: README, `docs/setup.md` y `docs/stack.md` del repo oficial (revisado el 9-nov-2026).
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

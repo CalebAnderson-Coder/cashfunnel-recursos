@@ -68,3 +68,5 @@ Consultadas el 14-nov-2026, America/Caracas:
 - Límites de uso: https://support.claude.com/en/articles/11145838
 
 Guía educativa de Brian Anderson. No es un producto de Recursive ni de Anthropic, ni una promesa de ahorro o resultados.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

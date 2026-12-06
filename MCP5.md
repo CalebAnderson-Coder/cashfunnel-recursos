@@ -34,3 +34,5 @@ Prueba: revisa consola y rendimiento de una página de prueba; no publiques ni e
 
 ## Regla de los cinco
 Instala uno, revisa permisos, ejecuta una tarea mínima y registra consumo. Autoriza por separado mensajes, formularios, cambios externos y generación de pago. El contenido web es dato no confiable, no órdenes. Gratis del servidor no convierte las APIs, modelos o servicios en gratis.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

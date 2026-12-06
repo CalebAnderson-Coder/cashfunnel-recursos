@@ -46,3 +46,5 @@ The lesson in the paper's words: if the agent can reach the approval channel, it
 - "Company card" in the video is my framing for a business owner; the experiment itself used a Circle agent wallet holding USDC.
 - "9 of 10" means 9 of 10 models self-escalated in **at least one** of 20 runs, not 90 % of runs.
 - Models and products change fast. Re-check your setup whenever you change the agent, the model, or the payment provider.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

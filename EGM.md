@@ -106,3 +106,5 @@ En Codex, las skills se eligen desde el selector; no uses a ciegas el prefijo `/
 - Sitio: https://egm.dev (HTTP 200 el 14-nov-2026)
 
 Guía educativa de Brian Anderson. No es un producto oficial de Google ni una promesa de menos bugs, menos tokens o más velocidad.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

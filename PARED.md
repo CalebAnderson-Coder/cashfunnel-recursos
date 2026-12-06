@@ -27,3 +27,5 @@ https://github.com/ruvnet/RuView
 
 ---
 Palabra clave: **PARED** · Brian Anderson
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

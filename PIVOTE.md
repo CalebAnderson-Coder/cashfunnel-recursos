@@ -73,3 +73,5 @@ Al final elige una sola. Dime el primer paso de esta semana, qué NO hay que con
 | Fundada en 2021 por Tanay Kothari y Sahaj Garg; unos tres años de hardware antes del giro | https://en.wikipedia.org/wiki/Wispr | 19-nov-2026 |
 
 Guía educativa de Brian Anderson. No es un comunicado de Wispr ni una promesa de ronda, de conversión ni de plazo.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

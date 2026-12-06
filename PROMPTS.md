@@ -41,3 +41,5 @@ Tip: la mayoría de los prompts están en inglés. Puedes buscar en inglés y ag
 
 - prompts.chat, de [Fatih Kadir Akın](https://github.com/f) y contribuidores.
 - Sitio oficial: https://prompts.chat
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

@@ -40,3 +40,5 @@ Sustituye los marcadores por el repositorio y nombre verificados del resultado. 
 - [Skills CLI](https://github.com/vercel-labs/skills/)
 
 Guía educativa de Brian Anderson. No es una garantía de seguridad ni un producto oficial de Vercel.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

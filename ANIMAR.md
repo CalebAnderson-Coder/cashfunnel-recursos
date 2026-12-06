@@ -126,3 +126,5 @@ Consultadas el 14-nov-2026, America/Caracas (todas HTTP 200):
 - Framer: https://www.framer.com/pricing (Basic 10 USD/mes y Pro 30 USD/mes con facturación anual seleccionada; texto oficial sobre el ciclo de facturación citado arriba)
 
 Guía educativa de Brian Anderson. No es un producto de Motion, Anime.js, shadcn/ui ni Framer, ni una promesa de resultados de negocio.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

@@ -10,3 +10,5 @@
 2. **No instales todo de una.** Empieza solo con los agentes de revisión de seguridad/código.
 3. Pasa cada skill por SkillSpector antes de instalar (ver recurso SEGURO).
 4. Agrega más piezas cuando sepas qué hace cada una.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

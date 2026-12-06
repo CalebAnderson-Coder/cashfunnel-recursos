@@ -28,3 +28,5 @@ Una rutina cada mañana a las 9:00 que revise tu email, Slack y herramientas, y 
 - Llamar a terceros: avísales que es una IA y respeta las leyes de tu país.
 
 Fuentes: https://docs.bland.ai/integrations/mcp/clients/claude-code · https://www.bland.ai/ai-phone-number/claude-phone-calls
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

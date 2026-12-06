@@ -62,3 +62,5 @@ Consultadas el 14-nov-2026, America/Caracas (HTTP 200, salvo donde se indica):
 - Planes de Claude: https://claude.com/pricing (HTTP 200)
 
 Guía educativa de Brian Anderson. No es un producto de Stanford, de Hazy Research ni de Anthropic, ni una promesa de que reemplace a un asistente en la nube.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

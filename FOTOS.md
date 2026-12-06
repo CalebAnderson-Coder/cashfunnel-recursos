@@ -39,3 +39,5 @@ Si quieres mejorar muchas fotos sin límite diario, [Upscayl](https://upscayl.or
 - Gemini y Nano Banana son de Google: https://gemini.google/overview/image-generation/
 - Límites (1K gratis / 2K con plan, 18+ para editar): ayuda de Gemini, consultada el 23-nov-2026: https://support.google.com/gemini/answer/14286560
 - Upscayl: https://upscayl.org
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

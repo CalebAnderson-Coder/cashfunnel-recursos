@@ -68,3 +68,5 @@ Para publicar hay skills de flujo como `steam-publish` (SteamPipe, `steamcmd`, r
 - Logos de motores: **simple-icons** (CC0); marcas de sus dueños.
 - Tiendas: capturas públicas de Steam e itch.io.
 - La terminal de Claude Code del video es una recreación con el ejemplo real del README.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

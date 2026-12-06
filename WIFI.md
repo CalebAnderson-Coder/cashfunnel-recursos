@@ -29,3 +29,5 @@ No me pidas ni guardes contraseñas o claves. Si hace falta acceder al router, e
 - La lista de dispositivos puede ser incompleta. Un dispositivo desconocido no implica necesariamente una intrusión.
 - Para bloquear un dispositivo o cambiar la clave, revisa el panel del router y confirma cada cambio tú mismo; esto puede desconectar tus equipos.
 - El prompt es gratis; Claude Code y cualquier herramienta adicional dependen de su plan y condiciones.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

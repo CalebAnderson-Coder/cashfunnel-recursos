@@ -47,3 +47,5 @@ description: Úsalo cuando un cliente pida precio o cotización.
 Así una tarea de cuatro horas se vuelve una sola instrucción.
 
 Docs oficiales: https://docs.anthropic.com/en/docs/claude-code/memory · https://docs.anthropic.com/en/docs/claude-code/skills
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

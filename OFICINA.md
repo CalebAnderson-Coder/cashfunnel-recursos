@@ -28,3 +28,5 @@ https://github.com/paperclipai/paperclip
 
 ---
 Palabra clave: **OFICINA** · Brian Anderson
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

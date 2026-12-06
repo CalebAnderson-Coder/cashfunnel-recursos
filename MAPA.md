@@ -84,3 +84,5 @@ Luego, en Claude Code, llámalo por su nombre: «Activa el modo Proposal Strateg
 
 - README del repo (secciones «Quick Start», «The Agency Roster» y «Use as Reference»), consultado el 24-nov-2026.
 - Datos del repo en la API de GitHub (licencia MIT, estrellas), consultados el 24-nov-2026.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

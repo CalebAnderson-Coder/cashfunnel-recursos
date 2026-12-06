@@ -77,3 +77,5 @@ Repite el paso 3 con cada prueba que falle. Así la skill mejora con cada prueba
 - Buenas prácticas de skills (documentación oficial de Claude): https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices
 
 Comentaste **ENTRENA** y por eso te llegó esta guía. Si te sirve, cuéntame qué skill vas a crear primero.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

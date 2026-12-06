@@ -66,3 +66,5 @@ Antes de ejecutar algo que gaste API, dime qué comando es y cuánto podría cos
 - Guía de configuración: https://github.com/google-research/harness2/blob/main/docs/SETUP.md
 
 Comentaste **HARNESS** y por eso te llegó esta guía. Si lo pruebas, cuéntame en qué tarea lo usaste.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

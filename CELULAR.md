@@ -82,3 +82,5 @@ La primera vez, macOS te pide permisos de **Grabación de pantalla** y **Accesib
 ---
 
 ¿Te sirvió? Comenta en el video qué tarea del celular le darías primero.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

@@ -10,3 +10,5 @@
 2. Define tu cliente ideal (industria, cargo, país).
 3. Empieza con **10 prospectos** y **revisa cada correo antes de enviarlo**.
 4. Usa un dominio/correo secundario para envíos en frío y respeta las leyes anti-spam.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

@@ -27,3 +27,5 @@ https://github.com/obsidianmd/obsidian-skills
 
 ---
 Palabra clave: **NOTAS** · Brian Anderson
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

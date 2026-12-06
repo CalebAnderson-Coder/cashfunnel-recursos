@@ -6,3 +6,5 @@
 - Gratis, sin registro ni API key. Necesita Claude Code y Python 3.8+.
 - Instalar: copia la carpeta del skill a tus skills de Claude Code (o instálalo como plugin: `/arena-skill:arena`). Ver README.
 - Ojo: lanza subagentes por oleadas (10 por defecto), así que gasta bastante uso de tu plan. Resérvalo para decisiones importantes.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

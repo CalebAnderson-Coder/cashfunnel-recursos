@@ -46,3 +46,5 @@ Al abrirla por primera vez, dale los permisos que pide: **micrófono** y **acces
 
 - Handy, de [CJ Pais](https://github.com/cjpais) y contribuidores, licencia MIT.
 - Sitio oficial: https://handy.computer
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

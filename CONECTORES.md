@@ -14,3 +14,5 @@ Links: https://github.com/apify/apify-mcp-server · https://github.com/microsoft
 - Apify y Perplexity cobran por uso según su plan; revisa precios.
 - Buffer: la conexión ve **toda** tu cuenta y `create_post` puede publicar al instante. Deja activadas las confirmaciones.
 - Configura accesos mínimos y revisa lo que va a salir. Automatizar no es olvidarte del negocio.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

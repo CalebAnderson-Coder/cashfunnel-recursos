@@ -21,3 +21,5 @@ https://github.com/homeassistant-ai/ha-mcp
 
 ---
 Palabra clave: **CASA** · Brian Anderson
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

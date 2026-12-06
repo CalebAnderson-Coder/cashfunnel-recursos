@@ -45,3 +45,5 @@ Consultadas en el paquete del 18-nov-2026, America/Caracas:
 
 ---
 ¿Quieres que revisemos juntos qué se puede probar ahí y qué no deberías pegar nunca? Escríbeme por DM **@briananderson.ai**.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

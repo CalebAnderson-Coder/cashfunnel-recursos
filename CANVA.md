@@ -19,3 +19,5 @@ Fuentes: https://www.canva.com/resources/connect-canva-to-ai-agent/ · https://w
 
 ---
 ¿Quieres que la IA te haga todo el contenido? Escríbeme por DM **@briananderson.ai**.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

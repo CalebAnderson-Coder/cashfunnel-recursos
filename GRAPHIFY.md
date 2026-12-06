@@ -51,3 +51,5 @@ No uses como promesa las cifras que aparecen en shorts ajenos y no están sosten
 - Licencia del proyecto OSS: Apache 2.0
 
 Guía educativa de Brian Anderson. No es una garantía de ahorro de tokens ni un producto oficial de Graphify Labs.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

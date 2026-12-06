@@ -97,3 +97,5 @@ Guía educativa de Brian Anderson. No es un producto de Anthropic ni de ninguna 
 
 ---
 ¿Quieres que te lo armemos para tu negocio? Escríbeme por DM **@briananderson.ai**.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

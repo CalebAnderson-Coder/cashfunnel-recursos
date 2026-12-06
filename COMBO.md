@@ -48,3 +48,5 @@ En Claude Code también puedes instalar el plugin de Codex (documentación: http
 - Codex y ChatGPT Plus: https://openai.com/codex/ · https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus (hechos tomados de esas páginas oficiales el 14-nov-2026; al reconsultarlas esa noche, Cloudflare devolvió un desafío 403 desde este entorno, así que vuelve a abrirlas tú el día que compares)
 
 Guía educativa de Brian Anderson. No es un producto de Anthropic ni de OpenAI, ni una promesa de que el combo rinda igual que el Ultra ni de un ahorro fijo.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

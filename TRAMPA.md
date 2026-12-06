@@ -80,3 +80,5 @@ Hazlo **justo antes de publicar** cada versión, igual que en el video.
 
 - README del repo (secciones «30-Second Quick Start» y «How BLA Works»), consultado el 24-nov-2026.
 - https://bla.tools, https://bla.tools/get-started/ y https://bla.tools/faq/, consultados el 24-nov-2026.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

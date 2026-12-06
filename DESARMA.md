@@ -52,3 +52,5 @@ Si prefieres que lo instalemos por ti, escríbeme **SISTEMA**.
 - Copia estructuras, no contenido: ni frases, ni música, ni imágenes, ni la cara de nadie.
 - La skill no inicia sesión en ninguna red ni sigue, da like o comenta.
 - El video que bajes es solo para estudiarlo: no lo subas ni lo publiques.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

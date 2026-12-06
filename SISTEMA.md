@@ -93,3 +93,5 @@ Usar estas herramientas para construir tu app no garantiza por sí solo que pued
 - Obsidian, precios: https://obsidian.md/pricing · acuerdo: https://obsidian.md/terms
 
 Comentaste **SISTEMA** y por eso te llegó esta guía. Si te sirve, cuéntame qué vas a construir primero.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

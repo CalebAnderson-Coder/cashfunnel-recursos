@@ -68,3 +68,5 @@ El agente actual, según la ayuda de OpenAI, **no completa compras, reservas ni 
 Fuente: anuncio del 10-nov-2026, página de producto, artículo de ayuda «Setting up your business on ChatGPT» y especificación de product feeds (revisados el 11-nov-2026, America/Caracas).
 
 Guía educativa de Brian Anderson. No es un producto oficial de OpenAI ni una promesa de más visibilidad o ventas.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

@@ -108,3 +108,5 @@ Consultadas el 14-nov-2026, America/Caracas (todas HTTP 200):
 - Claude: https://claude.com · Claude Code: https://code.claude.com/docs
 
 Guía educativa de Brian Anderson. No es un producto de MotionSites ni de Anthropic, ni una promesa de resultados de negocio.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

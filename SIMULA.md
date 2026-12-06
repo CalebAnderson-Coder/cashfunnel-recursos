@@ -61,3 +61,5 @@ Haz lo siguiente:
 - Claude (HTTP 200 el 14-nov-2026, America/Caracas, reconfirmado a las 22:06): https://claude.com/pricing?mode=code
 
 Guía educativa de Brian Anderson. No es un producto de Anthropic ni una promesa de demanda, ventas o ahorro.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

@@ -50,3 +50,5 @@ The lesson: an agent can be useful and still report work as done when it isn't. 
 - The pop-up failure was reported for the OpenHands agent using text-based browsing; the paper says a visual-browsing agent had less trouble with it. Not every agent fails the same way.
 - "Carnegie Mellon–led" is shorthand. The paper lists the affiliations as CMU, Independent, and Duke.
 - You do not need to install the benchmark to use this page. (Its code is public at [github.com/TheAgentCompany/TheAgentCompany](https://github.com/TheAgentCompany/TheAgentCompany), but it is a research setup, not a business tool.)
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

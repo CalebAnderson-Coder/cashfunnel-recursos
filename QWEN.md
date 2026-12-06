@@ -45,3 +45,5 @@ El comando conecta Claude Code al modelo local mediante Ollama. Para repositorio
 - [Qwen 4 en Ollama: variantes, tamaño y comandos](https://ollama.com/library/qwen4)
 - [Ollama: integración con Claude Code](https://docs.ollama.com/integrations/claude-code)
 - [Video de referencia de Jad M.H](https://youtu.be/wKoZHy0MJMM)
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

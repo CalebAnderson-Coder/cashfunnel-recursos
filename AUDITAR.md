@@ -13,3 +13,5 @@ OpenAI lanzó GPT-6 Cyber (5 nov 2026): 81 vulnerabilidades high-severity en Fir
 
 ## Extra
 Un agente con acceso a todo es una puerta. Dale solo el acceso de la tarea. Lee también **PERMISOS** y **SEGURO** en el índice de recursos.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

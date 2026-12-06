@@ -24,3 +24,5 @@ Caso real CashFunnel: una revendedora de Belcorp con 84 vendedoras → 304 pagos
 
 ---
 ¿Quieres saber qué tarea de **tu** negocio puede hacer un agente? Escríbeme por DM **@briananderson.ai**.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

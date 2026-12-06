@@ -39,3 +39,5 @@ Empieza listando mis cuentas conectadas (list_accounts) y confirma que estás co
 
 ---
 ¿Quieres que te lo dejemos conectado en tu Claude? Escríbeme por DM **@briananderson.ai**.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

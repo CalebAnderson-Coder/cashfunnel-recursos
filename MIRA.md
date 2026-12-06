@@ -22,3 +22,5 @@ https://github.com/bradautomates/claude-video
 
 ---
 Palabra clave: **MIRA** · Brian Anderson
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

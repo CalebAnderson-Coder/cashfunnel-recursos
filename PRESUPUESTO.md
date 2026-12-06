@@ -40,3 +40,5 @@ El bot **recomienda**; el dinero lo mueve **una persona**.
 
 ---
 ¿Quieres que te lo armemos con tus cuentas? Escríbeme por DM **@briananderson.ai**.
+
+Agenda tu reel de regalo (15 min): https://calendly.com/brian-agentlead/done-with-you

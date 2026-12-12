@@ -1,10 +1,10 @@
 # CARPETA: rehaz la edición de un reel tuyo con un agente de IA, sin tocar el guion ni la voz
 
-Recurso del video «Rehice mi reel con un agente de IA: cómo pasó de 969 a 8.920 vistas (y qué NO mejoró)» — Brian Anderson / CashFunnel, 12 de diciembre de 2026.
+Recurso del video «Rehíce mi reel con un agente de IA y pasó de 969 a 24.574 vistas» — Brian Anderson / CashFunnel, 11 de diciembre de 2026.
 
-Comentaste **CARPETA**: esta guía es gratis y completa el método. La carpeta de pago (opcional) está al final.
+Comentaste **CARPETA**: esta guía es gratis y completa el método. La guía no tiene costo.
 
-Es un método de seis pasos: tomas un reel que ya publicaste (buen guion, pero la gente se sale al principio), **congelas** el guion, la voz y el llamado a la acción, le das **solo la edición** a un agente de IA con un brief claro, lo revisas con una lista de control y lo mides contra el original. Esta guía completa ese método por sí sola.
+Es un método de seis pasos: tomas un reel que ya publicaste (buen guion, pero la gente se sale al principio), **congelas** el guion, la voz y el llamado a la acción, le das **solo la edición** a un agente de IA con un brief claro, lo revisas con una lista de control y lo mides contra el original. Esta guía completa ese método por sí sola. En el video lo resumo en cuatro pasos; aquí van desglosados en seis.
 
 ## El caso real (para que sepas qué esperar)
 
@@ -22,12 +22,14 @@ Reel PARED, Instagram @briananderson.ai. Mismo guion, misma voz, mismo texto de 
 
 Fíjate en lo que **no** cambió: los guardados por cada mil vistas quedaron casi iguales. La edición no hizo el contenido más útil; cambió cuánta gente lo vio y cuánta se quedó. Y es **un solo reel**: no sé qué parte del salto fue la edición y cuál el momento o el algoritmo. No te prometo vistas.
 
+La tabla compara las dos versiones a la edad de la medición (la nueva, con unas 7 horas). El título del video usa la cifra más reciente: el reel nuevo ya suma 24.574 vistas según Zernio, leídas el 11 de diciembre de 2026.
+
 ## Antes de empezar
 
 - Un reel tuyo ya publicado y sus fuentes: guion, audio de la voz, tomas o capturas.
 - Un agente de IA de pago que use skills (Claude Code, Codex). Las skills son archivos `SKILL.md` con instrucciones: https://code.claude.com/docs/en/skills
 - Node.js y ffmpeg. Blender es opcional (solo si quieres planos 3D).
-- Para el movimiento yo usé **Remotion** (https://www.remotion.dev/docs). Tiene su propia licencia: revisa si tu uso comercial requiere una (https://www.remotion.dev/license).
+- Para el movimiento yo usé **Remotion** (https://www.remotion.dev/docs). Según su página (consultada el 11 de diciembre de 2026) es gratis para individuos y equipos de hasta 3 personas, incluso si cobras por tu trabajo: https://www.remotion.dev/license. Revisa la página por si cambia.
 - Tiempo: en mi caso, una ronda de corrección tomó unas 2 h 40 min con render en CPU. Empieza con un reel corto.
 
 ## Paso 1. Elige bien el reel
@@ -129,27 +131,21 @@ ffmpeg -i mi_reel.mp4 -af ebur128=peak=true -f null -
 - Si solo cambian las vistas y no los guardados por mil, es lo mismo que me pasó: la edición cambió el alcance y la retención, no la utilidad.
 - Repite con otros reels antes de concluir nada. Uno solo no prueba nada.
 
-## Qué no hace la versión gratis
+## Qué incluye esta guía
 
-Esta guía te da el método, el brief, una skill de arranque y la lista de control. **No trae** mis skills ni mis plantillas ya armadas, ni edita el reel por ti.
+Todo lo necesario para repetir el método: los seis pasos, la plantilla del brief, una skill de arranque y la lista de control. No hace falta ningún archivo aparte.
 
-- Si quieres el material empaquetado (skills, recursos y plantillas para que una agencia edite mejor): hay una carpeta de pago de **USD 27**, un solo pago. Pagas por PayPal o Binance y la recibes por WhatsApp: https://contenido-en-sistema.pages.dev/
-- Es un recurso para agencias y equipos de edición; no prometemos vistas ni ventas.
+- No es un servicio: no edita el reel por ti, y no prometemos vistas ni ventas.
 - Si prefieres que lo hagamos por ti, eso es otro servicio: agenda abajo tu reel de regalo.
 
 ## Límites
 
 - Es un solo reel y una sola medición: no es una prueba controlada.
 - Necesitas un agente de IA de pago; el costo de tu plan va aparte.
-- Remotion, Blender y ffmpeg tienen cada uno su propia licencia: revísalas antes de usarlas en trabajo comercial.
+- Remotion, Blender y ffmpeg tienen cada uno sus propios términos de uso: revísalos antes de usarlos en trabajo comercial.
 - El 3D en Blender puede tardar horas de render en una computadora sin GPU.
-- No copies material de otras personas (clips, música, interfaces): usa solo lo tuyo o lo que tengas licencia para usar.
+- No copies material de otras personas (clips, música, interfaces): usa solo lo tuyo o lo que tengas permiso para usar.
 - Los comandos son de la documentación de cada herramienta; revisa la versión actual antes de usarlos.
-
-## Relacionado
-
-- `EDITAR`: el Herk Edit Kit, otra ruta para que un agente edite tus videos y guarde tus notas en skills.
-- `EDIT`: un primer corte de un video hablado con ffmpeg y faster-whisper.
 
 Si quieres aprender a hacer reels con IA paso a paso, la comunidad «Contenido en Sistema» en Skool es gratis: https://www.skool.com/primer-empleado-ia-6500
 
